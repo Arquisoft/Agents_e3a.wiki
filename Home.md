@@ -32,4 +32,18 @@ Distribución general del trabajo:
 	2 cambios en código (Pelayo y Saul)
 
 
+# Acta nº3 (15/02/2018)
+Participantes
+- Saul
+- Pelayo
+- Amelia
+- Francisco
+
+Comentamos los avances realizados desde la última reunión. Repasamos documentación realizada por Fran y Amelia y verificamos correspondencia con el código modificado por Saúl y Pelayo.
+Se habla también sobre las conversaciones mantenidas con la otra parte del equipo (el otro grupo de trabajo), a quienes ofrecimos ayuda en dos ocasiones creyendo que sólo había dos integrantes en el equipo. Parece que de momento se están arreglando bien y afirman no tener problemas para esta primera entrega.
+
+Queda pendiente:
+- rematar documentación (word): Fran y Amelia
+- modificar y verificar pruebas: Fran y Amelia
+- modificar resto de código de la aplicación: Saúl y Pelayo.
 
