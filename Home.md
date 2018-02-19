@@ -47,3 +47,13 @@ Queda pendiente:
 - modificar y verificar pruebas: Fran y Amelia
 - modificar resto de código de la aplicación: Saúl y Pelayo.
 
+# Acta nº4 (19/02/2018)
+Participantes
+- Saul
+- Pelayo
+- Amelia
+- Francisco
+
+Tras la entrega de la primera parte del proyecto, comentamos el resultado sin nada importante que reseñar, ya que la corrección ha ido bastante bien.
+
+De cara al próximo entregable (elaboración de documentación de dos nuevos módulos, uno por cada parte del equipo), acordamos hablar con la otra mitad del equipo para tener una reunión conjunta, fijar objetivos y repartir tareas.
