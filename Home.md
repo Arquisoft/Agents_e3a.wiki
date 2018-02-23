@@ -57,3 +57,13 @@ Participantes
 Tras la entrega de la primera parte del proyecto, comentamos el resultado sin nada importante que reseñar, ya que la corrección ha ido bastante bien.
 
 De cara al próximo entregable (elaboración de documentación de dos nuevos módulos, uno por cada parte del equipo), acordamos hablar con la otra mitad del equipo para tener una reunión conjunta, fijar objetivos y repartir tareas.
+
+# Acta nº5 (23/02/2018)
+Participantes
+- Saul
+- Pelayo
+- Amelia
+- Francisco
+
+Repaso del enunciado del segundo entregable, en general se han discutido y tomado parte las decisiones de diseño del módulo InciDarshboard que debemos incluir en la documentación. Hemos elaborado una lista con nuevos requisitos que iremos completando a lo largo de los siguientes días. Además, se realizará una reuinón con el equipo Loader_e3a para compartir nuestros avances y tomar decisiones en común.
+
