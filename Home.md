@@ -65,5 +65,21 @@ Participantes
 - Amelia
 - Francisco
 
-Repaso del enunciado del segundo entregable, en general se han discutido y tomado parte las decisiones de diseño del módulo InciDarshboard que debemos incluir en la documentación. Hemos elaborado una lista con nuevos requisitos que iremos completando a lo largo de los siguientes días. Además, se realizará una reuinón con el equipo Loader_e3a para compartir nuestros avances y tomar decisiones en común.
+Repaso del enunciado del segundo entregable, en general se han discutido y tomado parte las decisiones de diseño del módulo InciDarshboard que debemos incluir en la documentación. Hemos elaborado una lista con nuevos requisitos. Además, se realizará una reuinón con el equipo Loader_e3a para compartir nuestros avances y tomar decisiones en común.
+
+El siguiente objetivo es completar el documento Word con la lista de nuevos requisitos (disponible en OneDrive) para la siguiente clase de prácticas (26/02/2018)
+
+# Acta nº6 (26/02/2018)
+Participantes
+- Saul
+- Pelayo
+- Amelia
+- Francisco
+
+Se ha confirmado la reunión con los integrantes de Loader_e3a para el día 27/02/2018.
+Hemos repasado la lista con los nuevos requisitos, uno por uno para mejorar o modificar en los que fuese necesario. Además, a cada integrante del grupo se le han asignado 3 requisitos para añadirlos en la documentación y hacer las modificaciones necesarias.
+
+Queda pendiente:
+ - Cada integrante debe añadir sus requisitos y realizar las modificaciones oportunas en la documentación.
+ - Reunión con el grupo Loader_e3a.
 
