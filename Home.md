@@ -84,7 +84,7 @@ Queda pendiente:
  - Reunión con el grupo Loader_e3a.
 
 
-# Acta nº6 (27/02/2018)
+# Acta nº7 (27/02/2018)
 Participantes
 - Saúl
 - Pelayo
