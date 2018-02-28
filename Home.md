@@ -98,5 +98,6 @@ Nos hemos reunido los integrantes de ambos grupos, las actividades y temas que s
 - Repaso de los nuevos requisitos.
 - Como modificar la documentación con los requisitos obtenidos.
 - Decisiones respecto a la BD.
+
 De forma general, para todos los integrantes queda pendiente:
 - Añadir los nuevos requisitos a la documentación.
