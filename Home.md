@@ -101,3 +101,4 @@ Nos hemos reunido los integrantes de ambos grupos, las actividades y temas que s
 
 De forma general, para todos los integrantes queda pendiente:
 - Añadir los nuevos requisitos a la documentación.
+- Modificar diagramas
