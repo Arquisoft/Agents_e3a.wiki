@@ -83,3 +83,20 @@ Queda pendiente:
  - Cada integrante debe añadir sus requisitos y realizar las modificaciones oportunas en la documentación.
  - Reunión con el grupo Loader_e3a.
 
+
+# Acta nº6 (27/02/2018)
+Participantes
+- Saúl
+- Pelayo
+- Amelia
+- Francisco
+
+- Álvaro
+- Álvaro
+
+Nos hemos reunido los integrantes de ambos grupos, las actividades y temas que se han discutido son: 
+- Repaso de los nuevos requisitos
+- Como modificar la documentación con los requisitos obtenidos
+- Decisiones respecto a la BD
+De forma general, para todos los integrantes queda pendiente:
+- Añadir los nuevos requisitos a la documentación
