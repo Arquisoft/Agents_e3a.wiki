@@ -102,3 +102,23 @@ Nos hemos reunido los integrantes de ambos grupos, las actividades y temas que s
 De forma general, para todos los integrantes queda pendiente:
 - Añadir los nuevos requisitos a la documentación.
 - Modificar diagramas
+
+
+# Acta nº8 (06/08/2018)
+Participante:
+- Saúl
+- Amelia
+- Pelayo
+- Francisco
+- Álvaro Cabrero 
+- Álvaro Gonzalez
+- Labra
+- Aquilino
+
+Nos hemos reunido ambos grupos (a excepción de Jose, pendiente de seguir o no en evolución continua) con los profesores Labra y Aquilino, para hablar sobre el desequilibrio de ritmo y calidad de trabajo entre nuestro grupo y el otro. Además de aclarar el por qué de la no asistencia de Álvaro Gonzalez a la revisión de la documentación que tuvo lugar el día 05/03/2018.
+
+Los profesores nos han aconsejado que solucionemos nosotros los problemas de desequilibrio dándonos varias opciones:
+- Uno de nosotros pasa al otro grupo para reorganizarlo e intentar solucionar los problemas de la primera entrega de código. 
+- Los grupos se mantienen como están pero nuestro grupo asumiría issues del otro grupo, rebajando así la carga de trabajo del otro grupo sin aumentar en exceso la carga de trabajo de ninguna persona de nuestro grupo.
+
+Queda pendiente para mañana día 07/08/2018 la decisión de cuál de estas dos opciones llevar a cabo
