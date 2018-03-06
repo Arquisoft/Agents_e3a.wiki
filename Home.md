@@ -121,4 +121,4 @@ Los profesores nos han aconsejado que solucionemos nosotros los problemas de des
 - Uno de nosotros pasa al otro grupo para reorganizarlo e intentar solucionar los problemas de la primera entrega de código. 
 - Los grupos se mantienen como están pero nuestro grupo asumiría issues del otro grupo, rebajando así la carga de trabajo del otro grupo sin aumentar en exceso la carga de trabajo de ninguna persona de nuestro grupo.
 
-Queda pendiente para mañana día 07/08/2018 la decisión de cuál de estas dos opciones llevar a cabo
+Queda pendiente para mañana día 07/08/2018 la decisión de cuál de estas dos opciones llevar a cabo.
