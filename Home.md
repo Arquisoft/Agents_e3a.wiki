@@ -105,7 +105,7 @@ De forma general, para todos los integrantes queda pendiente:
 
 
 # Acta nº8 (06/08/2018)
-Participante:
+Participantes:
 - Saúl
 - Amelia
 - Pelayo
